@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dowry Calculator 😂</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>💍 Calculate Your Dahej.com</h1>
+    <label>Name: <input type="text" id="name" /></label><br/>
+    <label>Age: <input type="number" id="age" min="1" max="100" /></label><br/>
+    <label>Salary (per month in ₹): <input type="number" id="salary" /></label><br/>
+    
+    <label>Gender: 
+      <select id="gender">
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+      </select>
+    </label><br/>
+
+    <label>Job Type:
+      <select id="job">
+        <option value="govt">Government Job</option>
+        <option value="private">Private Job</option>
+        <option value="startup">Startup</option>
+        <option value="freelancer">Freelancer</option>
+        <option value="berozgar">Berozgar (😵‍💫)</option>
+      </select>
+    </label><br/>
+
+    <label>Education:
+      <select id="education">
+        <option value="phd">PhD</option>
+        <option value="masters">Masters</option>
+        <option value="bachelors">Bachelors</option>
+        <option value="diploma">Diploma</option>
+        <option value="school">School Pass</option>
+      </select>
+    </label><br/>
+
+    <label>Family Background:
+      <select id="family">
+        <option value="rich">Rich</option>
+        <option value="middle">Middle Class</option>
+        <option value="struggling">Struggling</option>
+      </select>
+    </label><br/>
+
+<label>Do you know how to make chai? ☕</label><br/>
+<select id="chai">
+  <option value="yes">Yes, 3 types!</option>
+  <option value="little">A bit, kinda</option>
+  <option value="no">No, I burn water 😅</option>
+</select><br/>
+
+<label>Do you have any cattles? 🐄</label><br/>
+<select id="cattles">
+  <option value="none">Nope</option>
+  <option value="1-2">1–2 cows/buffaloes</option>
+  <option value="3-5">3–5 (Mini dairy) 🐃</option>
+  <option value="6+">6+ (Gaushala level) 😎</option>
+</select><br/>
+
+<label>Aapke paas property kitni hai? 🏠</label><br/>
+<select id="property">
+  <option value="0">Kuch bhi nahi 😔</option>
+  <option value="1">1 plot / flat</option>
+  <option value="2-3">2–3 properties</option>
+  <option value="4+">4+ (Baap re!)</option>
+</select><br/>
+
+
+    
+
+    <button onclick="calculateWorth()">Calculate Dowry</button>
+    <div id="output" style="display: none;"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
